@@ -5,7 +5,7 @@ Download JEC logos and banners from our communication kit to communicate about J
   <tbody>
     <tr valign="top">
       <td width="70%">
-        ![Original JEC Banner](https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-logo.png)
+        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-logo.png" alt="Original JEC Banner" title="Original JEC Banner"/>
       </td>
       <td width="30%">
          Original Banner:<br/>
@@ -13,7 +13,7 @@ Download JEC logos and banners from our communication kit to communicate about J
     </tr>
     <tr valign="top">
       <td width="70%">
-        ![Original JEC Banner](https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-logo-bw.png)
+        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-logo-bw.png"  alt="Black & White JEC Banner" title="Black & White JEC Banner"/>
       </td>
       <td width="30%">
          Black & White Banner:<br/>
