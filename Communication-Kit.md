@@ -1,0 +1,1 @@
+Download JEC logos and banners from our communication kit to communicate about JEC projects towards your network.
