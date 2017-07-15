@@ -8,7 +8,7 @@ Download JEC logos and banners from our communication kit to communicate about J
         <img src="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-logo.png" alt="Original JEC Banner"/>
       </td>
       <td width="30%">
-         Original Banner:<br/>
+         Original Banner:<br/><br/>
          <ul>
            <li><a href="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-logo.png">1399x535 pixels</a></li>
          </ul>
@@ -19,7 +19,7 @@ Download JEC logos and banners from our communication kit to communicate about J
         <img src="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-logo-bw.png"  alt="Black & White JEC Banner"/>
       </td>
       <td width="30%">
-         Black & White Banner:<br/>
+         Black & White Banner:<br/><br/>
          <ul>
            <li><a href="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-logo-bw.png">1399x535 pixels</a></li>
            </ul>
@@ -36,7 +36,7 @@ Download JEC logos and banners from our communication kit to communicate about J
         <img src="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-avatar-512-px.png" alt="Original JEC Logo"/>
       </td>
       <td width="30%">
-         Original Logo:<br/>
+         Original Logo:<br/><br/>
          <ul>
            <li><a href="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-avatar-512-px.png">512x512 pixels</a></li>
            <li><a href="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-avatar-256-px.png">256x256 pixels</a></li>
@@ -49,7 +49,7 @@ Download JEC logos and banners from our communication kit to communicate about J
         <img src="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-avatar-bw-512-px.png"  alt="Black & White JEC Logo"/>
       </td>
       <td width="30%">
-         Black & White Logo:<br/>
+         Black & White Logo:<br/><br/>
          <ul>
            <li><a href="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-avatar-bw-512-px.png">512x512 pixels</a></li>
            <li><a href="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-avatar-bw-256-px.png">256x256 pixels</a></li>
