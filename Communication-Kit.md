@@ -32,7 +32,7 @@ Download JEC logos and banners from our communication kit to communicate about J
 <table  width="100%">
   <tbody>
     <tr valign="top">
-      <td width="70%" styles="text-align:center">
+      <td width="70%" style="text-align:center">
         <img src="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-avatar-256-px.png" alt="Original JEC Logo"/>
       </td>
       <td width="30%">
@@ -45,7 +45,7 @@ Download JEC logos and banners from our communication kit to communicate about J
       </td>
     </tr>
     <tr valign="top">
-      <td width="70%">
+      <td width="70%" style="text-align:center">
         <img src="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-avatar-bw-256-px.png"  alt="Black & White JEC Logo"/>
       </td>
       <td width="30%">
