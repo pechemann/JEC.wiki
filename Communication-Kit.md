@@ -33,7 +33,7 @@ Download JEC logos and banners from our communication kit to communicate about J
   <tbody>
     <tr valign="top">
       <td width="70%">
-        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-avatar-512-px.png" alt="Original JEC Logo"/>
+        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-avatar-256-px.png" alt="Original JEC Logo"/>
       </td>
       <td width="30%">
          Original Logo:<br/><br/>
@@ -46,7 +46,7 @@ Download JEC logos and banners from our communication kit to communicate about J
     </tr>
     <tr valign="top">
       <td width="70%">
-        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-avatar-bw-512-px.png"  alt="Black & White JEC Logo"/>
+        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-avatar-bw-256-px.png"  alt="Black & White JEC Logo"/>
       </td>
       <td width="30%">
          Black & White Logo:<br/><br/>
