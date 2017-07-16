@@ -59,3 +59,20 @@ Download JEC logos and banners from our communication kit to communicate about J
     </tr>
   </tbody>
 </table>
+
+## JEC Presentations Templates
+<table>
+  <tbody>
+    <tr valign="top">
+      <td width="70%">
+        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/assets/templates/open-office/jec-background.png" alt="OpenOffice JEC Template"/>
+      </td>
+      <td width="30%">
+         OpenOffice Template:<br/><br/>
+         <ul>
+           <li><a href="https://github.com/pechemann/JEC/raw/master/assets/templates/open-office/jec-template.otp">download</a></li>
+         </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
