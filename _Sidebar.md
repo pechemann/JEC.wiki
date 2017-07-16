@@ -3,6 +3,7 @@
 * [Communication Kit](Communication-Kit)
 
 **Documentation**
-* EJP _(Entreprise JavaScript Project)_
+* Entreprise JavaScript Project _(EJP)_
+* Jslets
 * [JUTA Wiki](https://github.com/pechemann/jec-juta/wiki)
 * JARS Wiki
