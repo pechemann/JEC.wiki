@@ -11,10 +11,10 @@
 | jec-jdi            | ![Progress](http://progressed.io/bar/0)   | Not scheduled yet |
 | jec-juta           | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-glasscat       | ![Progress](http://progressed.io/bar/0)   | Still under POC project |
-| jec-glasscat-core  | ![Progress](http://progressed.io/bar/90)   | In progress |
+| jec-glasscat-core  | ![Progress](http://progressed.io/bar/90)  | Some missing unit testing classes |
 | jec-glasscat-cmd   | ![Progress](http://progressed.io/bar/0)   | Still under POC project |
 | jec-glasscat-cli   | ![Progress](http://progressed.io/bar/0)   | Still under POC project |
-| jec-sandcat        | ![Progress](http://progressed.io/bar/0)   | Still under POC project |
+| jec-sandcat        | ![Progress](http://progressed.io/bar/3)   | In progress |
 | jec-bobcat         | ![Progress](http://progressed.io/bar/0)   | Not scheduled yet |
 | jec-wildcat        | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-tiger          | ![Progress](http://progressed.io/bar/100) | --- |
