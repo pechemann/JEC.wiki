@@ -22,3 +22,12 @@ The following projects are parts of the JEC default implementations:
 - **[jec-bobcat](https://github.com/pechemann/jec-bobcat)**: the official Bobcat repository. Bobcat is the default implementation of the JDI specification.
 - **[jec-wildcat](https://github.com/pechemann/jec-wildcat)**: the official Wildcat repository; Wildcat is the default archetypes manager for the GlassCat Application Server.
 - **[jec-tiger](https://github.com/pechemann/jec-tiger)**: the GlassCat JUTA implementation, based upon the [Mocha JavaScript test framework](https://mochajs.org/).
+
+
+## JEC Samples Repositories
+
+The following projects provide developers fully functional examples based upon the JEC specifications:
+
+- **[jec-sample-tiger](https://github.com/pechemann/jec-sample-tiger)**: a simple project that shows how to write unit tests by using the [JUTA specification](https://github.com/pechemann/jec-juta) and the [Tiger framework](https://github.com/pechemann/jec-tiger).
+- **[jec-sample-glasscat](https://github.com/pechemann/jec-sample-glasscat)**: contains [GlassCat](https://github.com/pechemann/jec-glasscat) sample applications.
+- **[jec-sample-sandcat](https://github.com/pechemann/jec-sample-sandcat)**: contains a [Sandcat](https://github.com/pechemann/jec-sandcat) sample application that shows how to easily write RESTful services.
