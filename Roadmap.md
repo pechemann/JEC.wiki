@@ -2,7 +2,7 @@
 
 ## JEC Projects Progress
 
-To get a description of the following projects, please refer to the [List of JEC Projects Repositories](List-of-JEC-Projects-Repositories).
+To get a description of the following projects, please refer to the [List of JEC Projects Repositories](List-of-JEC-Projects-Repositories) section.
 
 | Project            | Progress                                  | Comments  |
 | ------------------ | :---------------------------------------: | :-------: |
