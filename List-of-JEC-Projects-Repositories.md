@@ -1,6 +1,6 @@
 ## JEC Specifications
 
-The following projects are either parts of the JEC specifications:
+The following projects are parts of the JEC specifications:
 
 - **[JEC](https://github.com/pechemann/JEC)**: solely contains presentation documents related to the JEC project.
 - **[jec-commons](https://github.com/pechemann/jec-commons)**: contains common dependencies shared by JEC implementations.
