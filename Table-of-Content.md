@@ -4,6 +4,7 @@
   * [JEC Publications](./JEC-Publications)
     * [Presentations](./JEC-Publications#presentations)
     * [Communication Kit](./Communication-Kit)
-  * Documentation]
+  * Documentation
+    * [JUTA Wiki](https://github.com/pechemann/jec-juta/wiki)
   * [Roadmap](./Roadmap)
   * [Partners and Sponsors List](./Partners-and-Sponsors-List)
