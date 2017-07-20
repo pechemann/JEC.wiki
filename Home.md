@@ -10,6 +10,7 @@ JEC intends to provide a well defined and easy-to-use infrastructure to JavaScri
 - an integrated solution for modern Web development
 - an effective solution for JavaScript apps scalability 
 
+Got to the Wiki [Table of Content](./Table-of-Content)
 
 [jec-url]: https://github.com/pechemann/JEC
 [jec-logo]: https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-logo.png
