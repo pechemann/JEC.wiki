@@ -3,6 +3,7 @@
 * Resources
   * [JEC Publications](./JEC-Publications)
     * [Presentations](./JEC-Publications#presentations)
+    * [Articles](./JEC-Publications#articles)
     * [Communication Kit](./Communication-Kit)
   * Documentation
     * [JUTA Wiki](https://github.com/pechemann/jec-juta/wiki)
