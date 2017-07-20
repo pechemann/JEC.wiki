@@ -8,7 +8,7 @@
         <br/>
         <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/jec-jars-overview-thumb.png"/>
         <br/>
-        <a href="#">download</a>
+        <a href="https://github.com/pechemann/JEC/raw/master/presentations/jec-jars-overview.pdf">download</a>
       </td>
       <td width="25%"></td>
       <td width="25%"></td>
