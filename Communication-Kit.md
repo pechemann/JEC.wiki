@@ -57,6 +57,19 @@ Download JEC logos and banners from our communication kit to communicate about J
            </ul>
       </td>
     </tr>
+    <tr valign="top">
+      <td width="70%">
+        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-avatar-blue-512-px.png"  alt="Blue JEC Logo"/>
+      </td>
+      <td width="30%">
+         Blue Logo:<br/><br/>
+         <ul>
+           <li><a href="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-avatar-blue-512-px.png">512x512 pixels</a></li>
+           <li><a href="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-avatar-blue-256-px.png">256x256 pixels</a></li>
+           <li><a href="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-logos/jec-avatar-blue-128-px.png">128x128 pixels</a></li>
+           </ul>
+      </td>
+    </tr>
   </tbody>
 </table>
 
