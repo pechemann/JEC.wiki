@@ -1,6 +1,9 @@
+**JEC Publications**
+* [Presentations](./JEC-Publications#presentations)
+
 **Project Management**
 * [Roadmap](Roadmap)
-* [Communication Kit](Communication-Kit)
+* [Communication Kit](./Communication-Kit)
 
 **Documentation**
 * Entreprise JavaScript Project _(EJP)_
