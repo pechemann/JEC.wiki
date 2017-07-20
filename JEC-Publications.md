@@ -3,8 +3,8 @@
 <table>
   <tbody>
     <tr valign="top">
-      <td width="25%">
-        JARS Overview<br/>
+      <td width="25%" styles="text-align:center">
+        <b>JARS Overview</b><br/>
         <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/jec-jars-overview-thumb.png"/>
       </td>
       <td width="25%"></td>
