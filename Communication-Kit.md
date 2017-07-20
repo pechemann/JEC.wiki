@@ -78,7 +78,7 @@ Download JEC logos and banners from our communication kit to communicate about J
   <tbody>
     <tr valign="top">
       <td width="70%">
-        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/assets/templates/open-office/jec-background.png" alt="OpenOffice JEC Template"/>
+        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/assets/templates/open-office/jec-diapo-background.png" alt="OpenOffice JEC Template"/>
       </td>
       <td width="30%">
          OpenOffice Template:<br/><br/>
