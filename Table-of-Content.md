@@ -1,4 +1,5 @@
 * [Home](./Home)
 
 * Resources
-  * [Publications](./publications)
+  * [JEC Publications](./JEC-Publications)
+    * [Presentations](./JEC-Publications#presentations)
