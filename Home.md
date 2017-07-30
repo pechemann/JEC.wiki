@@ -4,11 +4,12 @@ JavaScript Entreprise Container *(JEC)* is the standard in modern JavaScript ent
 
 [![][jec-logo]][jec-url]
 
-JEC intends to provide a well defined and easy-to-use infrastructure to JavaScript developers, with the following advantages:
+JEC provides an easy-to-use infrastructure to TypeScript and JavaScript developers, with the following advantages:
 - a standardized development environment
-- an efficient alternative to Java EE and Spring Boot
+- an efficient alternative to Spring Boot and Java EE
 - an integrated solution for modern Web development
 - an effective solution for JavaScript apps scalability 
+- an isomorphic approach for building microservices and Angular apps
 
 Got to the JEC Wiki [Table of Content](./Table-of-Content)
 
