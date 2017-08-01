@@ -1,5 +1,6 @@
 * [Home](./Home)
-* [List of JEC Projects Repositories](./List-of-JEC-Projects-Repositories)
+* Overview
+  * [List of JEC Projects Repositories](./List-of-JEC-Projects-Repositories)
 * Resources
   * [JEC Publications](./JEC-Publications)
     * [Presentations](./JEC-Publications#presentations)
