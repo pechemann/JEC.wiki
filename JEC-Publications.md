@@ -8,7 +8,7 @@
         <br/>
         <!--<img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/jec-glasscat-overview-thumb.png"/>-->
         <br/>
-        <a href="https://github.com/pechemann/JEC/raw/master/presentations/jec-juta-overview.pdf">PDF</a>
+        PDF
         <br/>
         PowerPoint
       </td>
