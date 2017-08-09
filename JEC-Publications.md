@@ -4,6 +4,15 @@
   <tbody>
     <tr valign="top">
       <td width="25%" align="center">
+        <b>GlassCat Overview</b>
+        <br/>
+        <!--<img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/jec-glasscat-overview-thumb.png"/>-->
+        <br/>
+        <a href="https://github.com/pechemann/JEC/raw/master/presentations/jec-juta-overview.pdf">PDF</a>
+        <br/>
+        PowerPoint
+      </td>
+      <td width="25%" align="center">
         <b>JARS Overview</b>
         <br/>
         <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/jec-jars-overview-thumb.png"/>
@@ -21,7 +30,6 @@
         <br/>
         PowerPoint
       </td>
-      <td width="25%"></td>
       <td width="25%"></td>
     </tr>
   </tbody>
