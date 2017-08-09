@@ -6,7 +6,7 @@
       <td width="25%" align="center">
         <b>GlassCat Overview</b>
         <br/>
-        <!--<img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/assets/jec-glasscat-overview-thumb.png"/>-->
+        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/assets/jec-glasscat-overview-thumb.png"/>
         <br/>
         <a href="https://github.com/pechemann/JEC/raw/master/presentations/jec-glasscat-overview.pdf">PDF</a>
         <br/>
