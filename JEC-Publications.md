@@ -6,16 +6,16 @@
       <td width="25%" align="center">
         <b>GlassCat Overview</b>
         <br/>
-        <!--<img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/jec-glasscat-overview-thumb.png"/>-->
+        <!--<img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/assets/jec-glasscat-overview-thumb.png"/>-->
         <br/>
-        PDF
+        <a href="https://github.com/pechemann/JEC/raw/master/presentations/jec-glasscat-overview.pdf">PDF</a>
         <br/>
         PowerPoint
       </td>
       <td width="25%" align="center">
         <b>JARS Overview</b>
         <br/>
-        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/jec-jars-overview-thumb.png"/>
+        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/assets/jec-jars-overview-thumb.png"/>
         <br/>
         <a href="https://github.com/pechemann/JEC/raw/master/presentations/jec-jars-overview.pdf">PDF</a>
         <br/>
@@ -24,7 +24,7 @@
       <td width="25%" align="center">
         <b>JUTA Overview</b>
         <br/>
-        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/jec-juta-overview-thumb.png"/>
+        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/assets/jec-juta-overview-thumb.png"/>
         <br/>
         <a href="https://github.com/pechemann/JEC/raw/master/presentations/jec-juta-overview.pdf">PDF</a>
         <br/>
