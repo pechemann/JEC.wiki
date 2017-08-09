@@ -8,14 +8,18 @@
         <br/>
         <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/jec-jars-overview-thumb.png"/>
         <br/>
-        <a href="https://github.com/pechemann/JEC/raw/master/presentations/jec-jars-overview.pdf">Download</a>
+        <a href="https://github.com/pechemann/JEC/raw/master/presentations/jec-jars-overview.pdf">PDF</a>
+        <br/>
+        PowerPoint
       </td>
       <td width="25%" align="center">
         <b>JUTA Overview</b>
         <br/>
         <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/jec-juta-overview-thumb.png"/>
         <br/>
-        <a href="https://github.com/pechemann/JEC/raw/master/presentations/jec-juta-overview.pdf">Download</a>
+        <a href="https://github.com/pechemann/JEC/raw/master/presentations/jec-juta-overview.pdf">PDF</a>
+        <br/>
+        PowerPoint
       </td>
       <td width="25%"></td>
       <td width="25%"></td>
