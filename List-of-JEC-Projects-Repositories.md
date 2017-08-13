@@ -16,6 +16,7 @@ The following projects are parts of the JEC specifications:
 The following projects are parts of the JEC default implementations:
 
 - **[jec-glasscat](https://github.com/pechemann/jec-glasscat)**: the official GlassCat Application Server repository.
+- **[jec-glasscat-commands](https://github.com/pechemann/jec-glasscat-commands)**: Contains default commands used by GlassCat CLI to manage utilities.
 - **[jec-glasscat-core](https://github.com/pechemann/jec-glasscat-core)**: contains the GlassCat Application Server core components.
 - **[jec-glasscat-cli](https://github.com/pechemann/jec-glasscat-cli)**: the GlassCat command-line user interface.
 - **[jec-glasscat-admin](https://github.com/pechemann/jec-glasscat-admin)**: the GlassCat Administration Console repository.
@@ -24,7 +25,6 @@ The following projects are parts of the JEC default implementations:
 - **[jec-bobcat](https://github.com/pechemann/jec-bobcat)**: the official Bobcat repository. Bobcat is the default implementation of the JDI specification.
 - **[jec-wildcat](https://github.com/pechemann/jec-wildcat)**: the official Wildcat repository; Wildcat is the default archetypes manager for the GlassCat Application Server.
 - **[jec-tiger](https://github.com/pechemann/jec-tiger)**: the GlassCat JUTA implementation, based upon the [Mocha JavaScript test framework](https://mochajs.org/).
-
 
 ## JEC Samples Repositories
 
