@@ -19,7 +19,7 @@ To get a description of the following projects, please refer to the [List of JEC
 | jec-glasscat-core  | ![Progress](http://progressed.io/bar/90)  | Some missing unit testing classes |
 | jec-glasscat-cli   | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-glasscat-install | ![Progress](http://progressed.io/bar/100) | --- |
-| jec-sandcat        | ![Progress](http://progressed.io/bar/40)  | In progress |
+| jec-sandcat        | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-bobcat         | ![Progress](http://progressed.io/bar/0)   | Not scheduled yet |
 | jec-wildcat        | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-tiger          | ![Progress](http://progressed.io/bar/100) | --- |
