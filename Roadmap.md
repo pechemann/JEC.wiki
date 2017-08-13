@@ -6,16 +6,19 @@ To get a description of the following projects, please refer to the [List of JEC
 
 | Project            | Progress                                  | Comments  |
 | ------------------ | :---------------------------------------: | :-------: |
+| jec-cli            | ![Progress](http://progressed.io/bar/0)   | Not scheduled yet |
 | jec-commons        | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-commons-node   | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-exchange       | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-jars           | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-jdi            | ![Progress](http://progressed.io/bar/0)   | Not scheduled yet |
 | jec-juta           | ![Progress](http://progressed.io/bar/100) | --- |
-| jec-glasscat       | ![Progress](http://progressed.io/bar/0)   | Still under POC project |
+| jec-glasscat       | ![Progress](http://progressed.io/bar/80)   | In progress |
 | jec-glasscat-admin | ![Progress](http://progressed.io/bar/0)   | Still under POC project |
+| jec-glasscat-commands | ![Progress](http://progressed.io/bar/0)  | In progress |
 | jec-glasscat-core  | ![Progress](http://progressed.io/bar/90)  | Some missing unit testing classes |
 | jec-glasscat-cli   | ![Progress](http://progressed.io/bar/100) | --- |
+| jec-glasscat-install | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-sandcat        | ![Progress](http://progressed.io/bar/40)  | In progress |
 | jec-bobcat         | ![Progress](http://progressed.io/bar/0)   | Not scheduled yet |
 | jec-wildcat        | ![Progress](http://progressed.io/bar/100) | --- |
