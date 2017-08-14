@@ -13,8 +13,9 @@ To get a description of the following projects, please refer to the [List of JEC
 | jec-jars           | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-jdi            | ![Progress](http://progressed.io/bar/0)   | Not scheduled yet |
 | jec-juta           | ![Progress](http://progressed.io/bar/100) | --- |
-| jec-glasscat       | ![Progress](http://progressed.io/bar/95)   | In progress |
-| jec-glasscat-admin | ![Progress](http://progressed.io/bar/50)   | Still under jec-glasscat project |
+| jec-glasscat       | ![Progress](http://progressed.io/bar/95)  | In progress |
+| jec-glasscat-admin | ![Progress](http://progressed.io/bar/50)  | Still under jec-glasscat project |
+| jec-glasscat-bin   | ![Progress](http://progressed.io/bar/0)   | In progress |
 | jec-glasscat-commands | ![Progress](http://progressed.io/bar/80)  | Missing unit testing classes |
 | jec-glasscat-core  | ![Progress](http://progressed.io/bar/90)  | Some missing unit testing classes |
 | jec-glasscat-cli   | ![Progress](http://progressed.io/bar/100) | --- |
