@@ -7,6 +7,7 @@
     * [Articles](./JEC-Publications##tech-articles-on-jec)
     * [Communication Kit](./Communication-Kit)
   * Documentation
+    * JEC CLI Wiki
     * GlassCat Wiki
     * [JUTA Wiki](https://github.com/pechemann/jec-juta/wiki)
     * JARS Wiki
