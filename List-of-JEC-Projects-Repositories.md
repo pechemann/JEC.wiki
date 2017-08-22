@@ -19,7 +19,6 @@ The following projects are parts of the JEC default implementations:
 - **[jec-glasscat-commands](https://github.com/pechemann/jec-glasscat-commands)**: contains default commands used by GlassCat CLI to manage utilities.
 - **[jec-glasscat-core](https://github.com/pechemann/jec-glasscat-core)**: contains the GlassCat Application Server core components.
 - **[jec-glasscat-cli](https://github.com/pechemann/jec-glasscat-cli)**: the GlassCat command-line user interface.
-- **[jec-glasscat-admin](https://github.com/pechemann/jec-glasscat-admin)**: the GlassCat Administration Console repository.
 - **[jec-glasscat-install](https://github.com/pechemann/jec-glasscat-install)**: install utilities for the GlassCat application server.
 - **[jec-sandcat](https://github.com/pechemann/jec-sandcat)**: the official Sandcat repository; Sandcat is the default implementation of the JARS specification.
 - **[jec-bobcat](https://github.com/pechemann/jec-bobcat)**: the official Bobcat repository. Bobcat is the default implementation of the JDI specification.
