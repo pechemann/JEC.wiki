@@ -6,7 +6,7 @@ To get a description of the following projects, please refer to the [List of JEC
 
 | Project            | Progress                                  | Comments  |
 | ------------------ | :---------------------------------------: | :-------: |
-| jec-cli            | ![Progress](http://progressed.io/bar/5)   | Not scheduled yet |
+| jec-cli            | ![Progress](http://progressed.io/bar/5)   | In progress |
 | jec-commons        | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-commons-node   | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-exchange       | ![Progress](http://progressed.io/bar/100) | --- |
