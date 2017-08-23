@@ -17,6 +17,7 @@ The following projects are parts of the JEC default implementations:
 
 - **[jec-glasscat](https://github.com/pechemann/jec-glasscat)**: the official GlassCat Application Server repository.
 - **[jec-glasscat-commands](https://github.com/pechemann/jec-glasscat-commands)**: contains default commands used by GlassCat CLI to manage utilities.
+- **[jec-glasscat-admin](https://github.com/pechemann/jec-glasscat-admin)**: the GlassCat Administration Console repository.
 - **[jec-glasscat-core](https://github.com/pechemann/jec-glasscat-core)**: contains the GlassCat Application Server core components.
 - **[jec-glasscat-cli](https://github.com/pechemann/jec-glasscat-cli)**: the GlassCat command-line user interface.
 - **[jec-glasscat-install](https://github.com/pechemann/jec-glasscat-install)**: install utilities for the GlassCat application server.
