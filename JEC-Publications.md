@@ -4,9 +4,8 @@
   <tbody>
     <tr valign="top">
       <td width="25%" align="center">
-        &nbsp;
-        <br/>
         <b>GlassCat Overview</b>
+        <br/>
         <br/>
         <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/assets/jec-glasscat-overview-thumb.png"/>
         <br/>
@@ -15,9 +14,8 @@
         PowerPoint
       </td>
       <td width="25%" align="center">
-        &nbsp;
-        <br/>
         <b>JARS Overview</b>
+        <br/>
         <br/>
         <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/assets/jec-jars-overview-thumb.png"/>
         <br/>
@@ -27,7 +25,6 @@
       </td>
       <td width="25%" align="center">
         <b>JUTA Overview</b>
-        &nbsp;
         <br/>
         <br/>
         <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/assets/jec-juta-overview-thumb.png"/>
