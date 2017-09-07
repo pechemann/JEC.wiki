@@ -1,6 +1,7 @@
 * [Home](./Home)
 * Overview
   * [List of JEC Projects Repositories](./List-of-JEC-Projects-Repositories)
+  * [JEC Standard Annotations](./JEC-Standard-Annotations)
 * Resources
   * [JEC Publications](./JEC-Publications)
     * [Presentations](./JEC-Publications#presentations)
