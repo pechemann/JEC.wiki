@@ -5,6 +5,7 @@ JEC decorators are modern alternatives for JSON descriptors.
 ### Configuration Metadata
 * @Bootstrap
 * @CacheControl
+* @Scheduled
 * @Secured
 * @StaticResource
 
@@ -18,6 +19,8 @@ JEC decorators are modern alternatives for JSON descriptors.
 ## @Bootstrap Decorator
 
 ## @CacheControl Decorator
+
+## @Scheduled Decorator
 
 ## @Secured Decorator
 
