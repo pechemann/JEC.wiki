@@ -4,6 +4,10 @@
 
 [Pending section]
 
+## JEC Community
+
+[Pending section]
+
 ## Additional Resources
 
 * [JEC Projects Progress](JEC-Projects-Progress)
