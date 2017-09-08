@@ -13,4 +13,6 @@
     * [JUTA Wiki](https://github.com/pechemann/jec-juta/wiki)
     * JARS Wiki
   * [Roadmap](./Roadmap)
+    * [JEC Projects Progress](./JEC-Projects-Progress)
+    * [JEC Projects TODOS](./JEC-Projects-TODOS)
   * [Partners and Sponsors List](./Partners-and-Sponsors-List)
