@@ -45,7 +45,8 @@
     </tr>
     <tr valign="top">
       <td width="25%" align="center">
-        <b>JCAD Overview</b>
+        <b>JCAD</b>
+        <br/>
         <br/>
         <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/assets/jec-jcad-thumb.jpg"/>
         <br/>
