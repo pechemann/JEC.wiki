@@ -43,6 +43,24 @@
         PowerPoint
       </td>
     </tr>
+
+    <tr valign="top">
+      <td width="25%" align="center">
+        <b>JCAD Overview</b>
+        <br/>
+        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/assets/jec-jcad-thumb.png"/>
+        <br/>
+        <a href="https://github.com/pechemann/JEC/raw/master/presentations/jec-jcad.pdf">PDF</a>
+        <br/>
+        PowerPoint
+      </td>
+      <td width="25%" align="center">
+      </td>
+      <td width="25%" align="center">
+      </td>
+      <td width="25%" align="center">
+      </td>
+    </tr>
   </tbody>
 </table>
 
