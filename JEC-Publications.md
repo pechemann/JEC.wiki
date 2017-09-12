@@ -43,7 +43,6 @@
         PowerPoint
       </td>
     </tr>
-
     <tr valign="top">
       <td width="25%" align="center">
         <b>JCAD Overview</b>
@@ -54,12 +53,9 @@
         <br/>
         PowerPoint
       </td>
-      <td width="25%" align="center">
-      </td>
-      <td width="25%" align="center">
-      </td>
-      <td width="25%" align="center">
-      </td>
+      <td width="25%" align="center"></td>
+      <td width="25%" align="center"></td>
+      <td width="25%" align="center"></td>
     </tr>
   </tbody>
 </table>
