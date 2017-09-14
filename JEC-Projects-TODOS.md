@@ -2,6 +2,8 @@ Since JEC projects are still under development, please refer to this page to see
 
 ## JEC
 
+[Under progress]
+
 ## GlassCat
 
 | Feature                                        | Planned | Status |
@@ -14,6 +16,12 @@ Since JEC projects are still under development, please refer to this page to see
 
 ## JARS
 
+[Under progress]
+
 ## JUTA
 
+[Under progress]
+
 ## JDI
+
+[Under progress]
