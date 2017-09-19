@@ -17,7 +17,9 @@ Since JEC projects are still under development, please refer to this page to see
 
 ## JARS
 
-[Under progress]
+| Feature                                        | Planned | Status |
+| ---------------------------------------------- | :-----: | :----: |
+| Swagger integration                            |   ---   |   ---  |
 
 ## JUTA
 
