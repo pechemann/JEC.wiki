@@ -32,7 +32,6 @@ The following projects are parts of the JEC default implementations:
 The following projects provide developers fully functional examples based upon the JEC specifications:
 
 - **[jec-sample-tiger](https://github.com/pechemann/jec-sample-tiger)**: a simple project that shows how to write unit tests by using the [JUTA specification](https://github.com/pechemann/jec-juta) and the [Tiger framework](https://github.com/pechemann/jec-tiger).
-- **[jec-sample-glasscat](https://github.com/pechemann/jec-sample-glasscat)**: contains [GlassCat](https://github.com/pechemann/jec-glasscat) sample applications.
-- **[jec-sample-sandcat](https://github.com/pechemann/jec-sample-sandcat)**: contains a [Sandcat](https://github.com/pechemann/jec-sandcat) sample application that shows how to easily write RESTful services.
+- **[jec-app-samples](https://github.com/pechemann/jec-app-samples)**: contains EJP _([GlassCat](https://github.com/pechemann/jec-glasscat))_ sample applications.
 
 ## JEC Developers Tools
