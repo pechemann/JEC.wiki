@@ -13,6 +13,7 @@ Since JEC projects are still under development, please refer to this page to see
 | Add LDAP/REDIS connectors to complete security layer capabilities |   ---   |   ---  |
 | Implement jslets filters and interceptors      |   ---   |   ---  |
 | Complete authentication realms support         |   ---   |   ---  |
+| Add support for EJPs exports/imports           |   ---   |   ---  |
 
 ## JARS
 
