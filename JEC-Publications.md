@@ -33,6 +33,7 @@
         <br/>
         PowerPoint
       </td>
+      <td width="25%" align="center"></td>
     </tr>
     <tr valign="top">
       <td width="25%" align="center">
