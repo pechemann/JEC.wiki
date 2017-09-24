@@ -13,6 +13,15 @@
         <br/>
         PowerPoint
       </td>
+	  <td width="25%" align="center">
+        <b>GlassCat Product Overview</b>
+        <br/>
+        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/assets/jec-glasscat-product-overview-thumb.png"/>
+        <br/>
+        <a href="https://github.com/pechemann/JEC/raw/master/presentations/jec-glasscat-product-overview.pdf">PDF</a>
+        <br/>
+        PowerPoint
+      </td>
       <td width="25%" align="center">
         <b>GlassCat Overview</b>
         <br/>
@@ -23,20 +32,7 @@
         <br/>
         PowerPoint
       </td>
-      
-      <td width="25%" align="center">
-        <b>GlassCat Product Overview</b>
-        <br/>
-        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/assets/jec-glasscat-product-overview-thumb.png"/>
-        <br/>
-        <a href="https://github.com/pechemann/JEC/raw/master/presentations/jec-glasscat-product-overview.pdf">PDF</a>
-        <br/>
-        PowerPoint
-      </td>
-      <td width="25%" align="center"></td>
-    </tr>
-    <tr valign="top">
-      <td width="25%" align="center">
+	  <td width="25%" align="center">
         <b>JCAD</b>
         <br/>
         <br/>
@@ -46,7 +42,9 @@
         <br/>
         PowerPoint
       </td>
-<td width="25%" align="center">
+    </tr>
+    <tr valign="top">
+      <td width="25%" align="center">
         <b>JARS Overview</b>
         <br/>
         <br/>
@@ -67,6 +65,7 @@
         PowerPoint
       </td>
       <td width="25%" align="center"></td>
+	  <td width="25%" align="center"></td>
     </tr>
   </tbody>
 </table>
