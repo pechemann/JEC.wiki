@@ -64,8 +64,17 @@
         <br/>
         PowerPoint
       </td>
+      <td width="25%" align="center">
+        <b>App Sample</b>
+        <br/>
+        <br/>
+        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/assets/jec-modular-app-sample-thum.png"/>
+        <br/>
+        PDF
+        <br/>
+        PowerPoint
+      </td>
       <td width="25%" align="center"></td>
-	  <td width="25%" align="center"></td>
     </tr>
   </tbody>
 </table>
