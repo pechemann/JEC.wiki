@@ -16,6 +16,7 @@ Since JEC projects are still under development, please refer to this page to see
 | Implement jslets filters and interceptors      |   ---   |   ---  |
 | Complete authentication realms support         |   ---   |   ---  |
 | Add support for EJPs exports/imports           |   ---   |   ---  |
+| Implement JEC Timers API                       |   ---   |   ---  |
 
 ## JARS
 
