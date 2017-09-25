@@ -81,12 +81,12 @@ Download JEC logos and banners from our communication kit to communicate about J
   <tbody>
     <tr valign="top">
       <td width="70%">
-        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/assets/wallpapers/jec-channel-art-thumbnail.png" alt="JEC Youtube Channel Art"/>
+        <img src="https://raw.githubusercontent.com/pechemann/JEC/master/assets/jec-wallpapers/jec-channel-art-thumbnail.png" alt="JEC Youtube Channel Art"/>
       </td>
       <td width="30%">
          JEC  Youtube Channel Art:<br/><br/>
          <ul>
-           <li><a href="https://github.com/pechemann/JEC/raw/master/assets/wallpapers/jec-channel-art.png">download</a></li>
+           <li><a href="https://github.com/pechemann/JEC/raw/master/assets/jec-wallpapers/jec-channel-art.png">download</a></li>
          </ul>
       </td>
     </tr>
