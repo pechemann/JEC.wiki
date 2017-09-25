@@ -2,7 +2,9 @@ Since JEC projects are still under development, please refer to this page to see
 
 ## JEC
 
-[Under progress]
+| Feature                                        | Planned | Status |
+| ---------------------------------------------- | :-----: | :----: |
+| Add specification for Timers API               |   ---   |   ---  |
 
 ## GlassCat
 
