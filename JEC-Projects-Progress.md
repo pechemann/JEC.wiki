@@ -18,5 +18,5 @@ To get a description of the following projects, please refer to the [List of JEC
 | jec-bobcat         | ![Progress](http://progressed.io/bar/0)   | Not scheduled yet |
 | jec-wildcat        | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-cheetoh         | ![Progress](http://progressed.io/bar/0)   | In progress |
-| jec-wildcat-archetypes | ![Progress](http://progressed.io/bar/30) | In progress |
+| jec-wildcat-archetypes | ![Progress](http://progressed.io/bar/55) | In progress |
 | jec-tiger          | ![Progress](http://progressed.io/bar/100) | --- |
