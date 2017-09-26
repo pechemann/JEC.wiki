@@ -77,7 +77,7 @@
       <td width="25%" align="center">
         <b>Understanding</b>
         <br/>
-        Angular GPM
+        <b>Angular GPM</b>
         <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/assets/jec-angular-gpm-thumb.png"/>
         <br/>
         PDF
