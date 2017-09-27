@@ -70,7 +70,7 @@
         <br/>
         <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/assets/jec-modular-app-sample-thumb.png"/>
         <br/>
-        PDF
+        <a href="https://github.com/pechemann/JEC/raw/master/presentations/jec-modular-app-sample.pdf">PDF</a>
         <br/>
         PowerPoint
       </td>
