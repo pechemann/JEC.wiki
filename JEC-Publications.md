@@ -80,7 +80,7 @@
         <b>Angular GPM</b>
         <img src="https://raw.githubusercontent.com/pechemann/JEC/master/presentations/assets/jec-angular-gpm-thumb.png"/>
         <br/>
-        PDF
+        <a href="https://github.com/pechemann/JEC/raw/master/presentations/jec-understanding-angular-gpm.pdf">PDF</a>
         <br/>
         PowerPoint
       </td>
