@@ -1,6 +1,6 @@
 The JEC project extends a special thanks to the companies who wish to support us in a recurring way.
 
-<table>
+<!--<table>
   <tbody>
     <tr valign="top">
       <td width="25%" align="middle">
@@ -19,4 +19,4 @@ The JEC project extends a special thanks to the companies who wish to support us
       </td>
     </tr>
   </tbody>
-</table>
+</table>-->
