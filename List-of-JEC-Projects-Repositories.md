@@ -24,8 +24,15 @@ The following projects are parts of the JEC default implementations:
 - **[jec-bobcat](https://github.com/pechemann/jec-bobcat)**: the official Bobcat repository. Bobcat is the default implementation of the JDI specification.
 - **[jec-wildcat](https://github.com/pechemann/jec-wildcat)**: the official Wildcat repository; Wildcat is the default archetypes manager for the GlassCat Application Server.
 - **[jec-cheetoh](https://github.com/pechemann/jec-cheetoh)**: the GlassCat Project Model (_GPM_) loader.
-- **[jec-wildcat-archetypes](https://github.com/pechemann/jec-wildcat-archetypes)**: contains the default Wildcat archetypes provided to easily build GlassCat server projects.
 - **[jec-tiger](https://github.com/pechemann/jec-tiger)**: the GlassCat JUTA implementation, based upon the [Mocha JavaScript test framework](https://mochajs.org/).
+
+## JEC Default GPMs
+
+The following section provide developers GlassCat Project Models (GPMs) that allow to easily build and deploy JEC projects:
+
+- **[jec-gpm-angular](https://github.com/pechemann/jec-gpm-angular)**: a GlassCat Project Model (GPM) that deploys Angular applications with Material dependencies.
+- **[jec-gpm-basic](https://github.com/pechemann/jec-gpm-basic)**: a GlassCat Project Model (GPM) that deploys standard Entrepise JavaScript Projects (EJPs).
+- **[jec-gpm-microservice](https://github.com/pechemann/jec-gpm-microservice)**: a GlassCat Project Model (GPM) that deploys microservices based on the [JavaScript API for REST Services](https://github.com/pechemann/jec-jars) (JARS).
 
 ## JEC Samples Repositories
 
