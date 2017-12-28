@@ -15,9 +15,9 @@ To get a description of the following projects, please refer to the [List of JEC
 | jec-glasscat-cli   | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-glasscat-install | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-sandcat        | ![Progress](http://progressed.io/bar/100) | --- |
-| jec-bobcat         | ![Progress](http://progressed.io/bar/0)   | Not scheduled yet |
+| jec-sokoke         | ![Progress](http://progressed.io/bar/0)   | In progress |
 | jec-wildcat        | ![Progress](http://progressed.io/bar/100) | --- |
-| jec-cheetoh         | ![Progress](http://progressed.io/bar/0)   | In progress |
+| jec-cheetoh        | ![Progress](http://progressed.io/bar/0)   | In progress |
 | jec-gpm-angular    | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-gpm-basic      | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-gpm-microservice | ![Progress](http://progressed.io/bar/100) | --- |
