@@ -21,7 +21,7 @@ The following projects are parts of the JEC default implementations:
 - **[jec-glasscat-cli](https://github.com/pechemann/jec-glasscat-cli)**: the GlassCat command-line user interface.
 - **[jec-glasscat-install](https://github.com/pechemann/jec-glasscat-install)**: install utilities for the GlassCat application server.
 - **[jec-sandcat](https://github.com/pechemann/jec-sandcat)**: the official Sandcat repository; Sandcat is the default implementation of the JARS specification.
-- **[jec-bobcat](https://github.com/pechemann/jec-bobcat)**: the official Bobcat repository. Bobcat is the default implementation of the JDI specification.
+- **[jec-sokoke](https://github.com/pechemann/jec-sokoke)**: the official Sokoke repository. Sokoke is the default implementation of the JDI specification.
 - **[jec-wildcat](https://github.com/pechemann/jec-wildcat)**: the official Wildcat repository; Wildcat is the default archetypes manager for the GlassCat Application Server.
 - **[jec-cheetoh](https://github.com/pechemann/jec-cheetoh)**: the GlassCat Project Model (_GPM_) loader.
 - **[jec-tiger](https://github.com/pechemann/jec-tiger)**: the GlassCat JUTA implementation, based upon the [Mocha JavaScript test framework](https://mochajs.org/).
