@@ -17,7 +17,7 @@ To get a description of the following projects, please refer to the [List of JEC
 | jec-sandcat        | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-sokoke         | ![Progress](http://progressed.io/bar/5)   | In progress |
 | jec-wildcat        | ![Progress](http://progressed.io/bar/100) | --- |
-| jec-cheetoh        | ![Progress](http://progressed.io/bar/0)   | In progress |
+| jec-cheetoh        | ![Progress](http://progressed.io/bar/95)  | In progress |
 | jec-gpm-angular    | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-gpm-basic      | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-gpm-microservice | ![Progress](http://progressed.io/bar/100) | --- |
