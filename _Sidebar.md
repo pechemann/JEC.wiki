@@ -10,7 +10,8 @@
 
 **Documentation**
 * Entreprise JavaScript Project _(EJP)_
-* GlassCat Wiki
+* [GlassCat Wiki](https://github.com/pechemann/jec-glasscat/wiki)
 * Jslets
 * [JUTA Wiki](https://github.com/pechemann/jec-juta/wiki)
 * JARS Wiki
+* JDI Wiki
