@@ -9,9 +9,10 @@
     * [Communication Kit](./Communication-Kit)
   * Documentation
     * JEC CLI Wiki
-    * GlassCat Wiki
+    * [GlassCat Wiki](https://github.com/pechemann/jec-glasscat/wiki)
     * [JUTA Wiki](https://github.com/pechemann/jec-juta/wiki)
     * JARS Wiki
+    * JDI Wiki
   * [Roadmap](./Roadmap)
     * [JEC Projects Progress](./JEC-Projects-Progress)
     * [JEC Projects TODOS](./JEC-Projects-TODOS)
