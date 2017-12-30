@@ -1,4 +1,4 @@
-# JavaScript Entreprise Container *(JEC)* Projects
+# JavaScript Entreprise Container Projects
 
 JavaScript Entreprise Container *(JEC)* is the standard in modern JavaScript enterprise software.
 
