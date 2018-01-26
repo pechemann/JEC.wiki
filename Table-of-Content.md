@@ -2,7 +2,7 @@
 * Overview
   * [List of JEC Projects Repositories](./List-of-JEC-Projects-Repositories)
   * [JEC Standard Annotations](./JEC-Standard-Annotations)
-* Resources
+* Applications Developers Resources
   * [JEC Publications](./JEC-Publications)
     * [Presentations](./JEC-Publications#presentations)
     * [Articles](./JEC-Publications##tech-articles-on-jec)
@@ -17,3 +17,4 @@
     * [JEC Projects Progress](./JEC-Projects-Progress)
     * [JEC Projects TODOS](./JEC-Projects-TODOS)
   * [Partners and Sponsors List](./Partners-and-Sponsors-List)
+* Frameworks Developers Resources
