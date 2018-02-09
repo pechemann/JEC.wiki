@@ -10,6 +10,7 @@ The following projects are parts of the JEC specifications:
 - **[jec-jars](https://github.com/pechemann/jec-jars)**: contains dependencies shared by JARS implementations.
 - **[jec-jdi](https://github.com/pechemann/jec-jdi)**: contains dependencies shared by JDI implementations.
 - **[jec-juta](https://github.com/pechemann/jec-juta)**: contains dependencies shared by JUTA implementations.
+- **[jec-jws](https://github.com/pechemann/jec-jws)**: contains dependencies shared by JWS implementations.
 
 ## JEC Default Implementations
 
