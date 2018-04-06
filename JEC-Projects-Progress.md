@@ -2,7 +2,7 @@ To get a description of the following projects, please refer to the [List of JEC
 
 | Project            | Progress                                  | Status |
 | ------------------ | :---------------------------------------: | :-------: |
-| jec-cli            | ![Progress](http://progressed.io/bar/15)  | In progress |
+| jec-cli            | ![Progress](http://progressed.io/bar/55)  | In progress |
 | jec-commons        | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-commons-node   | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-exchange       | ![Progress](http://progressed.io/bar/100) | --- |
@@ -15,6 +15,7 @@ To get a description of the following projects, please refer to the [List of JEC
 | jec-glasscat-core  | ![Progress](http://progressed.io/bar/90)  | Some missing unit testing classes |
 | jec-glasscat-cli   | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-glasscat-install | ![Progress](http://progressed.io/bar/100) | --- |
+| jec-glasscat-template   | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-sandcat        | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-sokoke         | ![Progress](http://progressed.io/bar/60)  | In progress |
 | jec-wildcat        | ![Progress](http://progressed.io/bar/100) | --- |
@@ -23,3 +24,6 @@ To get a description of the following projects, please refer to the [List of JEC
 | jec-gpm-basic      | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-gpm-microservice | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-tiger          | ![Progress](http://progressed.io/bar/100) | --- |
+| jec-exchange-mock  | ![Progress](http://progressed.io/bar/80)  | In progress |
+| jec-jars-mock      | ![Progress](http://progressed.io/bar/100) | --- |
+| jec-jdi-mock       | ![Progress](http://progressed.io/bar/80)  | --- |
