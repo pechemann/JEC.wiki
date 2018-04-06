@@ -26,4 +26,4 @@ To get a description of the following projects, please refer to the [List of JEC
 | jec-tiger          | ![Progress](http://progressed.io/bar/100) | --- |
 | jec-exchange-mock  | ![Progress](http://progressed.io/bar/80)  | In progress |
 | jec-jars-mock      | ![Progress](http://progressed.io/bar/100) | --- |
-| jec-jdi-mock       | ![Progress](http://progressed.io/bar/80)  | --- |
+| jec-jdi-mock       | ![Progress](http://progressed.io/bar/100) | --- |
